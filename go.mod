@@ -24,7 +24,7 @@ require (
 )
 
 require (
-	cel.dev/expr v0.26.0 // indirect
+	cel.dev/expr v0.27.0 // indirect
 	dario.cat/mergo v1.0.2 // indirect
 	filippo.io/edwards25519 v1.2.0 // indirect
 	github.com/Azure/azure-sdk-for-go/sdk/azcore v1.24.1 // indirect
@@ -94,7 +94,7 @@ require (
 	github.com/kylelemons/godebug v1.1.0 // indirect
 	github.com/leodido/go-urn v1.5.0 // indirect
 	github.com/lucasb-eyer/go-colorful v1.4.1 // indirect
-	github.com/mailgun/mailgun-go/v5 v5.21.0 // indirect
+	github.com/mailgun/mailgun-go/v5 v5.22.0 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-runewidth v0.0.32 // indirect
 	github.com/mfridman/interpolate v0.2.0 // indirect
@@ -107,7 +107,7 @@ require (
 	github.com/natefinch/atomic v1.0.1 // indirect
 	github.com/ncruces/go-sqlite3 v0.39.0 // indirect
 	github.com/ncruces/go-sqlite3-wasm/v6 v6.8.35500 // indirect
-	github.com/ncruces/go-strftime v1.2.0 // indirect
+	github.com/ncruces/go-strftime v1.2.1 // indirect
 	github.com/ncruces/julianday v1.0.0 // indirect
 	github.com/oapi-codegen/runtime v1.10.0 // indirect
 	github.com/pandatix/go-abnf v0.5.5 // indirect
@@ -118,7 +118,7 @@ require (
 	github.com/pingcap/errors v0.11.5-0.20250523034308-74f78ae071ee // indirect
 	github.com/pingcap/failpoint v0.0.0-20261209131121-b465a999a6bc // indirect
 	github.com/pingcap/log v1.1.0 // indirect
-	github.com/pingcap/tidb/pkg/parser v0.0.0-20261209184251-0c55bd87c603 // indirect
+	github.com/pingcap/tidb/pkg/parser v0.0.0-20261211040425-51bb5e8eceb5 // indirect
 	github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c // indirect
 	github.com/prometheus/client_model v0.6.3 // indirect
 	github.com/prometheus/common v0.74.0 // indirect
@@ -140,10 +140,10 @@ require (
 	github.com/wasilibs/go-pgquery v0.0.0-20261201015026-6cf36888cb11 // indirect
 	github.com/wasilibs/wazero-helpers v0.0.0-20250123031827-cd30c44769bb // indirect
 	github.com/xo/terminfo v1.3.1 // indirect
-	github.com/yandex-cloud/go-genproto v0.148.0 // indirect
+	github.com/yandex-cloud/go-genproto v0.149.0 // indirect
 	github.com/ydb-platform/ydb-go-genproto v0.0.0-20261203151458-31e18c080d07 // indirect
 	github.com/ydb-platform/ydb-go-sdk-auth-environ v0.5.3 // indirect
-	github.com/ydb-platform/ydb-go-sdk/v3 v3.159.1 // indirect
+	github.com/ydb-platform/ydb-go-sdk/v3 v3.159.2 // indirect
 	github.com/ydb-platform/ydb-go-yc v0.12.5 // indirect
 	github.com/ydb-platform/ydb-go-yc-metadata v0.6.2 // indirect
 	github.com/ziutek/mymysql v1.5.4 // indirect
@@ -154,7 +154,7 @@ require (
 	go.uber.org/zap v1.28.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/crypto v0.61.0 // indirect
-	golang.org/x/exp v0.0.0-20261206190424-7640f1e0f9bf // indirect
+	golang.org/x/exp v0.0.0-20261210151726-b1bff2ab1152 // indirect
 	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
@@ -166,7 +166,7 @@ require (
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	howett.net/plist v1.0.1 // indirect
-	modernc.org/libc v1.83.0 // indirect
+	modernc.org/libc v1.83.1 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.13.1 // indirect
 	mvdan.cc/gofumpt v0.12.0 // indirect
