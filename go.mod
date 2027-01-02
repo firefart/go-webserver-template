@@ -51,7 +51,7 @@ require (
 	github.com/charmbracelet/x/term v0.2.2 // indirect
 	github.com/cli/browser v1.3.0 // indirect
 	github.com/clipperhouse/displaywidth v0.11.0 // indirect
-	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
+	github.com/clipperhouse/uax29/v2 v2.7.1 // indirect
 	github.com/coder/websocket v1.8.17 // indirect
 	github.com/cubicdaiya/gonp v1.0.4 // indirect
 	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc // indirect
@@ -108,7 +108,7 @@ require (
 	github.com/ncruces/go-sqlite3-wasm/v6 v6.9.35500 // indirect
 	github.com/ncruces/go-strftime v1.3.0 // indirect
 	github.com/ncruces/julianday v1.0.0 // indirect
-	github.com/oapi-codegen/runtime v1.11.0 // indirect
+	github.com/oapi-codegen/runtime v1.11.1 // indirect
 	github.com/pandatix/go-abnf v0.6.0 // indirect
 	github.com/paulmach/orb v0.15.0 // indirect
 	github.com/pelletier/go-toml v1.9.5 // indirect
@@ -128,7 +128,7 @@ require (
 	github.com/sqlc-dev/doubleclick v1.1.0 // indirect
 	github.com/sqlc-dev/marino v0.4.0 // indirect
 	github.com/sqlc-dev/meyer v0.1.3 // indirect
-	github.com/sqlc-dev/oliphant v0.2.1 // indirect
+	github.com/sqlc-dev/oliphant v0.2.2 // indirect
 	github.com/sqlc-dev/sqlc v1.32.0 // indirect
 	github.com/sqlc-dev/teesql v1.2.0 // indirect
 	github.com/sqlc-dev/zetajones v0.3.0 // indirect
@@ -162,7 +162,7 @@ require (
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	howett.net/plist v1.0.1 // indirect
-	modernc.org/libc v1.83.6 // indirect
+	modernc.org/libc v1.83.7 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.13.2 // indirect
 	mvdan.cc/gofumpt v0.12.0 // indirect
